@@ -2,7 +2,6 @@ Welcome to the Party AR wiki!
 
 Party AR is a web app that use Augmented Reality to play 3D scenes and animate them using Audio frequencies.
 
-
 ## Require:
 * Node.js > 20
 * React > 18
